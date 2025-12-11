@@ -1,0 +1,11 @@
+/* Extra styles only for login page (optional) */
+
+.auth-page h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#loginForm {
+  display: flex;
+  flex-direction: column;
+}

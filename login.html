@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - News Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="login.css" />
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>News Portal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="finance.html">Finance</a>
+      <a href="international.html">International</a>
+      <a href="sports.html">Sports</a>
+      <a href="login.html" class="active">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label>
+        Email:
+        <input type="email" id="loginEmail" required />
+      </label>
+      <label>
+        Password:
+        <input type="password" id="loginPassword" required />
+      </label>
+      <button type="submit">Login</button>
+      <p class="small-text">
+        Don’t have an account? <a href="signup.html">Sign up</a>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 News Portal</p>
+  </footer>
+</body>
+</html>

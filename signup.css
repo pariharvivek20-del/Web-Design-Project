@@ -1,0 +1,11 @@
+/* Extra styles only for signup page (optional) */
+
+.auth-page h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#signupForm {
+  display: flex;
+  flex-direction: column;
+}
